@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería - Agendar Cita</title>
+    <link rel="stylesheet" href="barbitas.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>La Navaja</h1>
+        <p>Barbería de Élite</p>
+        <div class="decorador">
+            <span></span>
+            ✦
+            <span></span>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <div class="titulo-form">
+            <h2>Agendar Cita</h2>
+            <p>Completa el formulario y nos pondremos en contacto contigo</p>
+        </div>
+
+        <form id="formCita">
+            <div class="grupo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+            </div>
+
+            <div class="grupo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" placeholder="Ej: juan@gmail.com" required>
+            </div>
+
+            <div class="grupo">
+                <label for="numero">Número de teléfono</label>
+                <input type="tel" id="numero" placeholder="Ej: 987654321" required>
+            </div>
+
+            <div class="grupo">
+                <label for="fecha">Fecha de la cita</label>
+                <input type="date" id="fecha" required>
+            </div>
+
+            <div class="grupo">
+                <label>Servicios</label>
+                <div class="checkboxes">
+                    <label class="checkbox-item">
+                        <input type="checkbox" value="Corte de cabello">
+                        <span>Corte de cabello</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" value="Arreglo de barba">
+                        <span>Arreglo de barba</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" value="Corte + Barba">
+                        <span>Corte + Barba</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" value="Afeitado clásico">
+                        <span>Afeitado clásico</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="grupo">
+                <label for="monto">Precio</label>
+                <input type="text" id="monto" readonly placeholder="Precio del servicio">
+            </div>
+
+
+            <button type="submit" class="btn" id="btnEnviar">Reservar Cita</button>
+
+            <div class="mensaje" id="mensaje"></div>
+        </form>
+    </div>
+
+    <footer>
+        © 2026 La Navaja — Todos los derechos reservados
+    </footer>
+
+    <script src="logica.js"></script>
+
+</body>
+
+</html>
